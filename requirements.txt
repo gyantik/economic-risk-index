@@ -1,0 +1,14 @@
+pandas
+numpy
+scipy
+statsmodels
+scikit-learn
+optuna
+duckdb
+matplotlib
+seaborn
+streamlit
+requests
+google-genai
+python-dotenv
+pytest
