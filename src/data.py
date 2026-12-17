@@ -17,7 +17,7 @@ RAW_PATH = Path("data/raw.csv")
 def fetch_indicator(code, countries, start=1996, end=2024):
     url = f"https://api.worldbank.org/v2/country/{';'.join(countries)}/indicator/{code}"
     resp = requests.get(url, params={"format": "json", "per_page": 20000,
-                                     "date": f"{start}:{end}"}, timeout=30)
+                                     "date": f"{start}:{end}"}, timeout=120)
     resp.raise_for_status()
     payload = resp.json()
     if len(payload) < 2 or not payload[1]:
